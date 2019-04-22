@@ -18,6 +18,8 @@ void mailcore_logger(int direction, const char * str, size_t size) {
     free(str2);
 }
 
+extern int MCLogEnabled;
+extern int mailstream_debug;
 
 MCLogEnabled = 1;
 mailstream_debug = 1;
